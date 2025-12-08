@@ -22,6 +22,15 @@ I'm a Computer Science and Engineering graduate from **Islamic University of Tec
 - Quick learner who enthusiastically embraces emerging technologies
 - Actively seeking software engineering opportunities to contribute to innovative projects
 
+## Experience
+
+**Game Development Trainee** @ Battery Low Interactive _(October 2024)_
+
+- Designed and built games from the ground up using Unity and C#
+- Developed physics-based games with custom movement mechanics and collision handling
+- Implemented interactive UI elements, animations, and scene management
+- Explored AR/VR fundamentals and real-time interaction design
+
 ## Technical Skills
 
 **Languages**  
@@ -152,14 +161,24 @@ I'm a Computer Science and Engineering graduate from **Islamic University of Tec
 
 [→ View Repository](https://github.com/abeshahsan/semantic-segmentation-from-scratch)
 
-## Experience
+## GitHub Stats
 
-**Game Development Trainee** @ Battery Low Interactive _(October 2024)_
+<p align="center">
+  <a href="https://github.com/abeshahsan">
+    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=abeshahsan&show_icons=true&theme=radical&count_private=true" />
+    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abeshahsan&layout=compact&theme=radical" />
+  </a>
+</p>
 
-- Designed and built games from the ground up using Unity and C#
-- Developed physics-based games with custom movement mechanics and collision handling
-- Implemented interactive UI elements, animations, and scene management
-- Explored AR/VR fundamentals and real-time interaction design
+<p align="center">
+  <a href="https://github.com/abeshahsan">
+    <img src="https://streak-stats.demolab.com/?user=abeshahsan&theme=radical" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=abeshahsan&color=blue" alt="Profile views" />
+</p>
 
 ## Let's Connect
 
