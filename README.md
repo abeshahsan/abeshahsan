@@ -56,28 +56,108 @@ I'm a Computer Science and Engineering graduate from **Islamic University of Tec
 
 ## Featured Projects
 
-#### [ChessDuel](https://github.com/abeshahsan/ChessDuel)
-Enterprise-grade real-time multiplayer chess platform built with **Next.js** and **TypeScript**. Features clean MVC architecture, secure NextAuth OAuth with JWT-based session management, and Socket.io for real-time gameplay.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**Tech Stack:** Next.js • MongoDB • NextAuth • Socket.io • Redux Toolkit
+### [ChessDuel](https://github.com/abeshahsan/ChessDuel)
 
-#### [Voice Reminder](https://github.com/abeshahsan/voice_reminder)
-AI-powered task management mobile application featuring innovative split-screen design with conversational chatbot. Leverages advanced Natural Language Understanding for intuitive voice command processing.
+**Real-time Multiplayer Chess Platform**
 
-**Tech Stack:** Flutter • SQLite • BLoC • Speech Recognition • NLU
+Developed with Next.js and TypeScript using an MVC-style architecture with Mongoose models, service layer, and API controllers. Implemented secure NextAuth OAuth authentication with strict email validation and JWT session checks. Designed for scalability, maintainability, and clean separation of concerns.
 
-#### [Tilawah](https://github.com/abeshahsan/Tilawah)
-Feature-rich single-page application for streaming Quran recitations with seamless audio playback, intelligent search, and playlist management using vanilla JavaScript patterns.
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socketdotio&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white)
 
-**Tech Stack:** jQuery • Node.js • Express.js • MySQL
+[→ View Repository](https://github.com/abeshahsan/ChessDuel)
 
-## Research & Thesis
+</td>
+<td width="50%" valign="top">
 
-**Weakly Supervised Semantic Segmentation With Image Labels**
+### [Voice Reminder](https://github.com/abeshahsan/voice_reminder)
 
-Developed a transformer-based approach using Swin Transformer alongside UniCL to enhance fine-grained object understanding in weakly supervised semantic segmentation. The method achieved improved Class Activation Maps with clearer boundaries and better spatial coherence, reaching **50% mean IoU**.
+**Intelligent Task Management Mobile App**
 
-[View Research Project →](https://github.com/abeshahsan/semantic-segmentation-from-scratch)
+Split-screen interface with visual todo list on top and conversational chatbot below. Features advanced NLU for natural voice command processing, SQLite database integration for persistent storage, and BLoC state management for real-time synchronization between voice interactions and visual updates.
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+
+[→ View Repository](https://github.com/abeshahsan/voice_reminder)
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### [Photo Wizard](https://github.com/abeshahsan/Photo-Wizard)
+
+**Desktop Image Editor from Scratch**
+
+A desktop app with comprehensive image editing features including crop, resize, blur, sharpen, exposure, brightness, contrast, saturation, warmth, mirror, rotate, and filters. Supports custom filter creation. All processing implemented from scratch using NumPy, without OpenCV or PIL.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![PyQt6](https://img.shields.io/badge/PyQt6-41CD52?style=flat-square&logo=qt&logoColor=white)
+
+[→ View Repository](https://github.com/abeshahsan/Photo-Wizard)
+
+</td>
+<td width="50%" valign="top">
+
+### [Tilawah](https://github.com/abeshahsan/Tilawah)
+
+**Quran Recitation Streaming Platform**
+
+A single-page web application for listening to Quran recitations from various Qaris. Features seamless playback with resume support, search by Surah or Qari, favorites, playlist management, and live updates – all implemented using EJS and jQuery without modern frontend frameworks.
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=flat-square&logo=jquery&logoColor=white)
+
+[→ View Repository](https://github.com/abeshahsan/Tilawah)
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### [LeetVSCode](https://github.com/abeshahsan/LeetVSCode)
+
+**VS Code Task Management Extension**
+
+An intelligent task management extension with a split-screen interface. Features advanced task organization and smart behavioral patterns to streamline developer workflows and boost coding efficiency directly within VS Code.
+
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![TailwindCSS](https://img.shields.io/badge/Tailwind-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
+
+[→ View Repository](https://github.com/abeshahsan/LeetVSCode)
+
+</td>
+<td width="50%" valign="top">
+
+### [Semantic Segmentation Research](https://github.com/abeshahsan/semantic-segmentation-from-scratch)
+
+**Weakly Supervised Segmentation with Image Labels**
+
+Pioneered a transformer-based approach using UniCL with Swin Transformer for finer local feature extraction. Experimented with CAM generation and refinement methods, improving affinity calculations and leveraging encoder intermediate features. Achieved **50% mean IoU** with clear improvements in fine-grained segmentation.
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+
+[→ View Repository](https://github.com/abeshahsan/semantic-segmentation-from-scratch)
+
+</td>
+</tr>
+</table>
 
 ## Experience
 
