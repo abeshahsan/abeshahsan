@@ -60,7 +60,9 @@ I'm a Computer Science and Engineering graduate from **Islamic University of Tec
 
 **Real-time Multiplayer Chess Platform**
 
-Developed with Next.js and TypeScript using an MVC-style architecture with Mongoose models, service layer, and API controllers. Implemented secure NextAuth OAuth authentication with strict email validation and JWT session checks. Designed for scalability, maintainability, and clean separation of concerns.
+- MVC architecture with Mongoose models, service layer, and API controllers
+- NextAuth OAuth authentication with email validation and JWT sessions
+- Real-time gameplay via Socket.io with Redux state management
 
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
@@ -75,7 +77,9 @@ Developed with Next.js and TypeScript using an MVC-style architecture with Mongo
 
 **Intelligent Task Management Mobile App**
 
-Split-screen interface with visual todo list on top and conversational chatbot below. Features advanced NLU for natural voice command processing, SQLite database integration for persistent storage, and BLoC state management for real-time synchronization between voice interactions and visual updates.
+- Split-screen interface: visual todo list + conversational chatbot
+- Advanced NLU for natural voice command processing
+- BLoC state management with SQLite for real-time sync
 
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
@@ -89,7 +93,9 @@ Split-screen interface with visual todo list on top and conversational chatbot b
 
 **Desktop Image Editor from Scratch**
 
-A desktop app with comprehensive image editing features including crop, resize, blur, sharpen, exposure, brightness, contrast, saturation, warmth, mirror, rotate, and filters. Supports custom filter creation. All processing implemented from scratch using NumPy, without OpenCV or PIL.
+- Full editing suite: crop, resize, blur, sharpen, exposure, brightness, contrast, saturation, warmth, transforms
+- Custom filter creation support
+- Built entirely with NumPy (no OpenCV/PIL dependencies)
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
@@ -103,7 +109,9 @@ A desktop app with comprehensive image editing features including crop, resize, 
 
 **Quran Recitation Streaming Platform**
 
-A single-page web application for listening to Quran recitations from various Qaris. Features seamless playback with resume support, search by Surah or Qari, favorites, playlist management, and live updates – all implemented using EJS and jQuery without modern frontend frameworks.
+- Seamless audio playback with resume capability
+- Search by Surah/Qari, favorites, and playlist management
+- Built with vanilla JavaScript (EJS + jQuery, no modern frameworks)
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
@@ -118,7 +126,9 @@ A single-page web application for listening to Quran recitations from various Qa
 
 **VS Code Task Management Extension**
 
-An intelligent task management extension with a split-screen interface. Features advanced task organization and smart behavioral patterns to streamline developer workflows and boost coding efficiency directly within VS Code.
+- Split-screen interface for intelligent task organization
+- Smart behavioral patterns for developer workflow optimization
+- Boosts coding efficiency directly within VS Code
 
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
@@ -133,7 +143,9 @@ An intelligent task management extension with a split-screen interface. Features
 
 **Weakly Supervised Segmentation with Image Labels**
 
-Pioneered a transformer-based approach using UniCL with Swin Transformer for finer local feature extraction. Experimented with CAM generation and refinement methods, improving affinity calculations and leveraging encoder intermediate features. Achieved **50% mean IoU** with clear improvements in fine-grained segmentation.
+- Transformer-based approach using UniCL + Swin Transformer for local feature extraction
+- Advanced CAM generation and refinement with improved affinity calculations
+- Achieved **50% mean IoU** with enhanced fine-grained detail capture
 
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
