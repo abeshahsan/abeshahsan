@@ -77,7 +77,7 @@ I'm a Computer Science and Engineering graduate from **Islamic University of Tec
 -   NextAuth OAuth authentication with email validation and JWT sessions
 -   Real-time gameplay via Socket.io with Redux state management
 </details>
-<br>
+
 
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
@@ -98,7 +98,7 @@ I'm a Computer Science and Engineering graduate from **Islamic University of Tec
 -   Advanced NLU for natural voice command processing
 -   BLoC state management with SQLite for real-time sync
 </details>
-<br>
+
 
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
@@ -117,7 +117,6 @@ I'm a Computer Science and Engineering graduate from **Islamic University of Tec
 -   Built entirely with NumPy (no OpenCV/PIL dependencies)
 
 </details>
-<br>
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
@@ -136,7 +135,6 @@ I'm a Computer Science and Engineering graduate from **Islamic University of Tec
 -   Search by Surah/Qari, favorites, and playlist management
 -   Built with vanilla JavaScript (EJS + jQuery, no modern frameworks)
 </details>
-<br>
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
@@ -156,7 +154,6 @@ I'm a Computer Science and Engineering graduate from **Islamic University of Tec
 -   Smart behavioral patterns for developer workflow optimization
 -   Boosts coding efficiency directly within VS Code
 </details>
-<br>
 
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
@@ -176,7 +173,6 @@ I'm a Computer Science and Engineering graduate from **Islamic University of Tec
 -   Built U-Net and Deeplab architectures from the ground up using PyTorch
 -   Trained and evaluated models on the Cityscapes, ADE20K datasets
 </details>
-<br>
 
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
