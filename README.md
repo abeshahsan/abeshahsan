@@ -1,6 +1,6 @@
 # Abesh Ahsan
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-abesh.dev-0a0a0a?style=flat-square)](https://abesh.dev)
+[![Portfolio](https://img.shields.io/badge/Portfolio-abeshahsan-0a0a0a?style=flat-square)](https://abeshahsan.github.io/portfolio)
 [![Resume](https://img.shields.io/badge/Resume-Download-1e293b?style=flat-square)](https://abeshahsan.github.io/portfolio/Abesh_Ahsan_Resume.pdf)
 [![Email](https://img.shields.io/badge/Email-abeshahsan2002%40gmail.com-047857?style=flat-square)](mailto:abeshahsan2002@gmail.com)
 
