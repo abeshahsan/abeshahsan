@@ -162,15 +162,6 @@ I'm always interested in discussing software development, machine learning, and 
 
 </div>
 
----
-
-*"Practical creation is the most effective way to learn"*
-I'm always interested in discussing software development, machine learning, and innovative tech solutions. Feel free to reach out!
-
-</div>
-
----
-
 <div align="center">
   
 *"Practical creation is the most effective way to learn"*
