@@ -4,6 +4,7 @@
   
 ![Software Engineer](https://img.shields.io/badge/Software_Engineer-Enthusiast-blue?style=for-the-badge)
 ![ML Researcher](https://img.shields.io/badge/ML_Researcher-Computer_Vision-green?style=for-the-badge)
+<br>
 ![Status](https://img.shields.io/badge/Status-Open_to_Opportunities-success?style=for-the-badge)
 
 </div>
