@@ -23,7 +23,7 @@ Software engineer and machine learning enthusiast building purposeful products a
 
 ## Selected Projects
 - **ChessDuel** · Real-time multiplayer chess platform with secure auth, socket-driven gameplay, and layered services tuned for maintainability. `Next.js · MongoDB · NextAuth · Socket.io · Redux Toolkit` [[Repo]](https://github.com/abeshahsan/ChessDuel)
-- **Voice Reminder** · Split-screen mobile productivity app that merges a visual to-do list with an AI-powered assistant and real-time BLoC synchronization. `Flutter · SQLite · Speech Recognition · NLU` [[Repo]](https://github.com/abeshahsan/voice_reminder)
+- **Voice Reminder** · Split-screen mobile productivity app that merges a visual todo list with an AI-powered assistant and real-time BLoC synchronization. `Flutter · SQLite · Speech Recognition · NLU` [[Repo]](https://github.com/abeshahsan/voice_reminder)
 - **Photo Wizard** · Desktop image editor built from scratch with pure NumPy, covering filters, exposure controls, and geometric transforms via optimized matrix math. `NumPy · PyQt6` [[Repo]](https://github.com/abeshahsan/Photo-Wizard)
 - **LeetVSCode** · VS Code extension for high-signal task management using intelligent split layouts and behavioral heuristics. `VS Code Extension API · Node.js · React · Tailwind CSS` [[Repo]](https://github.com/abeshahsan/LeetVSCode)
 - **Tilawah** · Full-stack Quran recitation streaming SPA with playlists, resume playback, and intelligent search—no modern framework dependencies. `Node.js · Express · MySQL · jQuery` [[Repo]](https://github.com/abeshahsan/Tilawah)
@@ -56,9 +56,9 @@ I explored weakly supervised semantic segmentation using a UniCL + Swin Transfor
 - Translating vision-transformer research learnings into production ML pipelines.
 
 ## Connect
-- Portfolio: https://abesh.dev (mirror: https://abeshahsan.github.io/portfolio)
+- Portfolio: https://abeshahsan.github.io/portfolio
 - Email: abeshahsan2002@gmail.com
 - Phone: +880 17-960-3333-1
-- Resume: https://abeshahsan.github.io/portfolio/Abesh_Ahsan_Resume.pdf
+- Resume: https://abeshahsan.github.io/portfolio/Abesh_Ahsan__CV.pdf
 
 If you are hiring for a team that values ownership, craftsmanship, and curiosity, feel free to reach out—I'd love to collaborate.
