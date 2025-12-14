@@ -185,7 +185,7 @@ I'm a Computer Science and Engineering graduate from **Islamic University of Tec
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abeshahsan)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](linkedin.com/in/abesh-ahsan-413282280)
-[![Portfolio](https://img.shields.io/badge/Portfolio-10B981?style=for-the-badge&logo=googlechrome&logoColor=white)](https://abeshahsan.github.io/portfolio)
+[![Portfolio](https://img.shields.io/badge/Portfolio-10B981?style=for-the-badge&logo=googlechrome&logoColor=white)](https://abeshahsan.github.io/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abeshahsan2002@gmail.com)
 
 I'm always interested in discussing software development, machine learning, and innovative tech solutions. Feel free to reach out!
