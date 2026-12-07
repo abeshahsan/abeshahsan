@@ -1,87 +1,35 @@
-# Hi, I'm Abesh Ahsan
+My name is K. M. Abesh Ahsan. I am a software engineer on the AI team at HawarIT. I work on quality-control software for aerial survey images. The work covers the whole chain: data annotation, training and evaluating models, turning them into a working application, and taking it to production.
 
-<div align="center">
-  
-![Software Engineer](https://img.shields.io/badge/Software_Engineer-Enthusiast-blue?style=for-the-badge)
-![ML Researcher](https://img.shields.io/badge/ML_Researcher-Computer_Vision-green?style=for-the-badge)
-<br>
-![Status](https://img.shields.io/badge/Status-Open_to_Opportunities-success?style=for-the-badge)
+I enjoy running experiments: changing one thing at a time, seeing what breaks, and finding out why. My favourite part is taking a real problem, turning it into a task a model can learn, and making that model work on our data.
 
-</div>
+Most of my work has been in computer vision, in particular image segmentation, object detection and vision-language models.
 
-## About Me
+Beyond computer vision, I have built desktop, web and mobile apps. Some of them were the front ends of my machine learning projects. Others I built for fun, to learn the tools behind them. I have also deployed one of these apps, an online games site.
 
-I'm a Computer Science and Engineering graduate from **Islamic University of Technology (IUT)** with a CGPA of **3.72**. I specialize in building scalable desktop, mobile, and web applications, with a strong interest in machine learning and computer vision.
-
-### What I Do
-
--   Recent CSE graduate passionate about transforming ideas into scalable solutions
--   Full-stack developer experienced in **React**, **Next.js**, **Flutter**, **Node.js**, and **Unity**
--   Conducted research on transformer-based weakly supervised semantic segmentation, achieving **50% mIoU**
--   Game Development Trainee at **Battery Low Interactive**, specializing in Unity and C#
--   Quick learner who enthusiastically embraces emerging technologies
--   Actively seeking software engineering opportunities to contribute to innovative projects
+More about me and my work on my site: [abeshahsan.github.io](https://abeshahsan.github.io/)
 
 ## Experience
 
-**Game Development Trainee** @ Battery Low Interactive _(October 2024)_
+- **Software Engineer, AI team**, [HawarIT](https://www.hawarit.com/), April 2026 – now
+- **Industrial Training, Game Development**, [Battery Low Interactive](https://batterylowinteractive.com/), October 2024
 
--   Designed and built games from the ground up using Unity and C#
--   Developed physics-based games with custom movement mechanics and collision handling
--   Implemented interactive UI elements, animations, and scene management
--   Explored AR/VR fundamentals and real-time interaction design
+## Education
 
-## Technical Skills
+**BSc in Computer Science & Engineering**, Islamic University of Technology (IUT), June 2021 – October 2025, CGPA 3.72 / 4.00
 
-**Languages**
+## Skills
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=flat&logo=java&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
+- **Languages:** Python, C++, C, JavaScript, Java, SQL
+- **Deep learning:** data collection, annotation, handling data drift, model training, fine-tuning, evaluation, deployment
+- **Computer vision:** OpenCV, torchvision, timm, Segmentation Models, Albumentations, scikit-image, Pillow
+- **ML libraries:** PyTorch, NumPy, Hugging Face Transformers, ONNX Runtime, TensorBoard
+- **LLM applications:** RAG, LangChain, LangGraph, Pinecone
+- **Desktop GUI:** PySide6, PyQt6, multithreading
+- **Packaging:** PyInstaller, Inno Setup, Cython
+- **Web development:** React, Next.js, Tailwind CSS, Node.js, Express.js, FastAPI, Flask, Docker
+- **Mobile development:** Flutter, BLoC, Realm
+- **Databases:** SQLite, MySQL, MongoDB, Redis
 
-**Frameworks & Libraries**
+## Contact
 
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white)
-![Unity](https://img.shields.io/badge/Unity-000000?style=flat&logo=unity&logoColor=white)
-
-**Tools & Technologies**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=flat&logo=socketdotio&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat&logo=redux&logoColor=white)
-
-
-## Let's Connect
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abeshahsan)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](linkedin.com/in/abesh-ahsan-413282280)
-[![Portfolio](https://img.shields.io/badge/Portfolio-10B981?style=for-the-badge&logo=googlechrome&logoColor=white)](https://abeshahsan.github.io/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abeshahsan2002@gmail.com)
-
-I'm always interested in discussing software development, machine learning, and innovative tech solutions. Feel free to reach out!
-
-</div>
-
-<div align="center">
-  
-*"Practical creation is the most effective way to learn"*
-
-</div>
+[Portfolio](https://abeshahsan.github.io/) · [LinkedIn](https://www.linkedin.com/in/abesh-ahsan-413282280/) · abeshahsan2002@gmail.com
