@@ -15,7 +15,10 @@ More about me and my work on my site: [abeshahsan.github.io](https://abeshahsan.
 
 ## Education
 
-**BSc in Computer Science & Engineering**, Islamic University of Technology (IUT), June 2021 – October 2025, CGPA 3.72 / 4.00
+**BSc in Computer Science & Engineering**<br/>
+Islamic University of Technology (IUT)<br/>
+June 2021 – October 2025<br/>
+CGPA 3.72 / 4.00<br/>
 
 ## Skills
 
